@@ -1,4 +1,4 @@
-# Naman Chittora
+# Portfolio Website
 
 [naman-chittora.vercel.app](https://naman-chittora.vercel.app/)
 
